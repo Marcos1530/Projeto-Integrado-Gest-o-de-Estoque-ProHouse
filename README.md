@@ -43,5 +43,5 @@
 * ###### Modelagem conceitual, lógica e física do banco de dados, desenvolvidas no diagrams.net
 * ###### Código SQL desenvolvido em MySQL
 * ###### Dashboard desenvolvido no Power BI
-* ###### Apresentação do projeto em vídeo 
+* ###### Assinatura da empresa
 
