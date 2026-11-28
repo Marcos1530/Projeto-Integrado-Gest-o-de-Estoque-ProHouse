@@ -20,7 +20,7 @@
 
 
 
-###### Projeto desenvolvido com o objetivo de organizar e gerenciar informações relacionadas a controle de estoques da empresa Pro House.
+###### Projeto Integrado desenvolvido para a empresa Pro House, com o objetivo de organizar e facilitar o controle de estoque de colchões, travesseiros e roupas de cama. O projeto utiliza MySQL para gerenciamento do banco de dados e Power BI para criação de uma dashboard interativa, permitindo visualizar e acompanhar as informações do estoque de maneira organizada.
 
 
 
